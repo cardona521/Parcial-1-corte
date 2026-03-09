@@ -1,0 +1,234 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes. Error detail: AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:44), pid=34188, tid=32540
+#
+# JRE version:  (24.0+36) (build )
+# Java VM: OpenJDK 64-Bit Server VM (24+36-3646, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: C:\Users\caard\AppData\Local\Temp\surefire8912633289930637103\surefirebooter-20260309001428087_3.jar C:\Users\caard\AppData\Local\Temp\surefire8912633289930637103 2026-03-09T00-14-27_911-jvmRun1 surefire-20260309001428087_1tmp surefire_0-20260309001428087_2tmp
+
+Host: 11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz, 12 cores, 7G,  Windows 11 , 64 bit Build 26100 (10.0.26100.7920)
+Time: Mon Mar  9 00:14:29 2026 Hora est. Pacífico, Sudamérica elapsed time: 1.029098 seconds (0d 0h 0m 1s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001f6eebff5a0):  JavaThread "Unknown thread" [_thread_in_vm, id=32540, stack(0x000000cf14c00000,0x000000cf14d00000) (1024K)]
+
+Stack: [0x000000cf14c00000,0x000000cf14d00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x7308c9]  (no source info available)
+V  [jvm.dll+0x8d9ca3]  (no source info available)
+V  [jvm.dll+0x8dc13d]  (no source info available)
+V  [jvm.dll+0x8dc7b3]  (no source info available)
+V  [jvm.dll+0x2aa046]  (no source info available)
+V  [jvm.dll+0xbe977]  (no source info available)
+V  [jvm.dll+0x35ae88]  (no source info available)
+V  [jvm.dll+0x89d3e3]  (no source info available)
+V  [jvm.dll+0x3f98fd]  (no source info available)
+V  [jvm.dll+0x885a76]  (no source info available)
+V  [jvm.dll+0x49604e]  (no source info available)
+V  [jvm.dll+0x497e21]  (no source info available)
+C  [jli.dll+0x52a1]  (no source info available)
+C  [ucrtbase.dll+0x37b0]  (no source info available)
+C  [KERNEL32.DLL+0x2e8d7]  (no source info available)
+C  [ntdll.dll+0x8c48c]  (no source info available)
+
+Lock stack of current Java thread (top to bottom):
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffc05c2f318, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+
+=>0x000001f6eebff5a0 (exited) JavaThread "Unknown thread"    [_thread_in_vm, id=32540, stack(0x000000cf14c00000,0x000000cf14d00000) (1024K)]
+Total: 1
+
+Threads with active compile tasks:
+Total: 0
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+UseCompressedClassPointers 1, UseCompactObjectHeaders 0
+Narrow klass pointer bits 32, Max shift 3
+Narrow klass base: 0xffffffffffffffff, Narrow klass shift: -1
+Encoding Range: [0xffffffffffffffff - 0x000000007fffffff), (2147483648 bytes)
+Klass Range:    [0x0000000000000000 - 0x0000000000000000), (0 bytes)
+Klass ID Range:  [4294967295 - 0) (1)
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 5 size 8 Array Of Cards #cards 10 size 36 Howl #buckets 4 coarsen threshold 1843 Howl Bitmap #cards 512 size 80 coarsen threshold 460 Card regions per heap region 1 cards per card region 2048
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.020 Loaded shared library C:\Users\caard\OneDrive\OpenJDK-24\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff63b800000 - 0x00007ff63b80e000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\java.exe
+0x00007ffce6f00000 - 0x00007ffce7167000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffce57e0000 - 0x00007ffce58a9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffce37e0000 - 0x00007ffce3bd1000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffce3f30000 - 0x00007ffce407b000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffcca6c0000 - 0x00007ffcca6d6000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\jli.dll
+0x00007ffcdddf0000 - 0x00007ffcdde0b000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\VCRUNTIME140.dll
+0x00007ffce51e0000 - 0x00007ffce53a5000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffce3be0000 - 0x00007ffce3c07000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffcc2070000 - 0x00007ffcc2303000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7922_none_3e089e1ee3342171\COMCTL32.dll
+0x00007ffce51b0000 - 0x00007ffce51db000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffce3c10000 - 0x00007ffce3d3a000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffce6b20000 - 0x00007ffce6bc9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffce3e80000 - 0x00007ffce3f23000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffce6850000 - 0x00007ffce6881000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffcdc7d0000 - 0x00007ffcdc7dc000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\vcruntime140_1.dll
+0x00007ffc99620000 - 0x00007ffc996ae000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\msvcp140.dll
+0x00007ffc04ff0000 - 0x00007ffc05d92000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\server\jvm.dll
+0x00007ffce53b0000 - 0x00007ffce546b000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffce6bd0000 - 0x00007ffce6c77000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffce55a0000 - 0x00007ffce56b8000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffce5130000 - 0x00007ffce51a4000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffce3640000 - 0x00007ffce369e000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffcd8560000 - 0x00007ffcd8595000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffcdc310000 - 0x00007ffcdc31b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffce3620000 - 0x00007ffce3634000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffce2550000 - 0x00007ffce256b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffcdb890000 - 0x00007ffcdb89a000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\jimage.dll
+0x00007ffce1670000 - 0x00007ffce18b2000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffce58b0000 - 0x00007ffce5c32000 	C:\WINDOWS\System32\combase.dll
+0x00007ffce5de0000 - 0x00007ffce5eb7000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffcbdcd0000 - 0x00007ffcbdd0b000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffce3dd0000 - 0x00007ffce3e75000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffcca5e0000 - 0x00007ffcca5fe000 	C:\Users\caard\OneDrive\OpenJDK-24\bin\java.dll
+0x00007ffce5c40000 - 0x00007ffce5dd5000 	C:\WINDOWS\System32\ole32.dll
+0x00007ffce5fd0000 - 0x00007ffce672f000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ffce4140000 - 0x00007ffce42aa000 	C:\WINDOWS\System32\wintypes.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Users\caard\OneDrive\OpenJDK-24\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7922_none_3e089e1ee3342171;C:\Users\caard\OneDrive\OpenJDK-24\bin\server
+
+VM Arguments:
+java_command: C:\Users\caard\AppData\Local\Temp\surefire8912633289930637103\surefirebooter-20260309001428087_3.jar C:\Users\caard\AppData\Local\Temp\surefire8912633289930637103 2026-03-09T00-14-27_911-jvmRun1 surefire-20260309001428087_1tmp surefire_0-20260309001428087_2tmp
+java_class_path (initial): C:\Users\caard\AppData\Local\Temp\surefire8912633289930637103\surefirebooter-20260309001428087_3.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+   size_t InitialHeapSize                          = 130023424                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2053111808                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5832704                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122945536                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122880000                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 2053111808                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Environment Variables:
+JAVA_HOME=C:\Users\caard\OneDrive\OpenJDK-24
+PATH=C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\PuTTY\;C:\Users\caard\.local\bin;C:\Users\caard\AppData\Local\Microsoft\WindowsApps;C:\Users\caard\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\caard\AppData\Roaming\npm;C:\Users\caard\Downloads\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;
+USERNAME=caard
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 141 Stepping 1, GenuineIntel
+TMP=C:\Users\caard\AppData\Local\Temp
+TEMP=C:\Users\caard\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.7920)
+OS uptime: 5 days 3:34 hours
+Hyper-V role detected
+
+CPU: total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 141 stepping 1 microcode 0x4e, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, avx512f, avx512dq, avx512cd, avx512bw, avx512vl, sha, fma, vzeroupper, avx512_vpopcntdq, avx512_vpclmulqdq, avx512_vaes, avx512_vnni, clflush, clflushopt, clwb, avx512_vbmi2, avx512_vbmi, hv, rdtscp, rdpid, fsrm, gfni, avx512_bitalg, f16c, cet_ibt, cet_ss, avx512_ifma
+Processor Information for the first 12 processors :
+  Max Mhz: 2688, Current Mhz: 2688, Mhz Limit: 2688
+
+Memory: 4k page, system-wide physical 7830M (214M free)
+TotalPageFile size 31382M (AvailPageFile size 52M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 14M, peak: 15M
+
+vm_info: OpenJDK 64-Bit Server VM (24+36-3646) for windows-amd64 JRE (24+36-3646), built on 2025-02-06T00:20:43Z with MS VC++ 17.6 (VS2022)
+
+END.
